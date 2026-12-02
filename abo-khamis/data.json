@@ -64,7 +64,7 @@
         {
           "id": "kofta",
           "name": "كفته",
-          "price": 600,
+          "price": 640,
           "image": "assets/images/Kofta-grilled.jpg",
           "byWeight": true,
           "weights": [
@@ -76,7 +76,7 @@
         {
           "id": "tarb",
           "name": "طرب",
-          "price": 640,
+          "price": 680,
           "image": "assets/images/Tarb-grilled.png",
           "byWeight": true,
           "weights": [
@@ -88,7 +88,7 @@
         {
           "id": "sogok",
           "name": "سدق",
-          "price": 600,
+          "price": 640,
           "image": "assets/images/Sdok-grilled.jpg",
           "byWeight": true,
           "weights": [
@@ -124,7 +124,7 @@
         {
           "id": "chicken-shish",
           "name": "فراخ مشويه شيش طاووق",
-          "price": 340,
+          "price": 360,
           "image": "assets/images/Chicken-shish.png",
           "byWeight": true,
           "weights": [
@@ -136,7 +136,7 @@
         {
           "id": "baneh-kg",
           "name": "كيلو بانيه مشوي",
-          "price": 440,
+          "price": 480,
           "image": "assets/images/Baneh-grilled.png",
           "byWeight": true,
           "weights": [
@@ -148,7 +148,7 @@
         {
           "id": "shish-kg",
           "name": "كيلو شيش طاووق",
-          "price": 440,
+          "price": 480,
           "image": "assets/images/Shish-grilled.jpg",
           "byWeight": true,
           "weights": [
@@ -172,7 +172,7 @@
         {
           "id": "meat-mix",
           "name": "مشكل لحوم",
-          "price": 750,
+          "price": 800,
           "image": "assets/images/meat-mix.jpg",
           "byWeight": true,
           "weights": [
